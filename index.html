@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-tutor About</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+        /*COLORS*/
+        /*GRAY*/
+        --color-gray-900: #1d2026;
+        --color-gray-800: #363b47;
+        --color-gray-700: #4e5566;
+        --color-gray-600: #6e7485;
+        --color-gray-500: #8c94a3;
+        --color-gray-400: #a1a5b3;
+        --color-gray-300: #b7bac7;
+        --color-gray-200: #ced1d9;
+        --color-gray-100: #e9eaf0;
+        --color-gray-50: #f5f7fa;
+        --color-white: #ffffff;
+        /*PRIMARY*/
+        --color-primary-900: #33140b;
+        --color-primary-800: #662916;
+        --color-primary-700: #993d20;
+        --color-primary-600: #cc522b;
+        --color-primary-500: #ff6636;
+        --color-primary-400: #ff855e;
+        --color-primary-300: #ffa386;
+        --color-primary-200: #ffddd1;
+        --color-primary-100: #ffeee8;
+        /*SECONDARY*/
+        --color-secondary-900: #111033;
+        --color-secondary-800: #222065;
+        --color-secondary-700: #342f98;
+        --color-secondary-600: #453fca;
+        --color-secondary-500: #564ffd;
+        --color-secondary-400: #7872fd;
+        --color-secondary-300: #9a95fe;
+        --color-secondary-200: #cdcbfe;
+        --color-secondary-100: #ebebff;
+        /*SUCCESS*/
+        --color-success-900: #07260a;
+        --color-success-800: #0e4c14;
+        --color-success-700: #15711f;
+        --color-success-600: #1c9729;
+        --color-success-500: #23bd33;
+        --color-success-400: #4fca5c;
+        --color-success-300: #7bd785;
+        --color-success-200: #c3e5c6;
+        --color-success-100: #e1f7e3;
+        /*warning*/
+        --color-warning-900: #331d06;
+        --color-warning-800: #65390c;
+        --color-warning-700: #985613;
+        --color-warning-600: #cc7319;
+        --color-warning-500: #fd8e1f;
+        --color-warning-400: #fda44c;
+        --color-warning-300: #febb79;
+        --color-warning-200: #fed1a5;
+        --color-warning-100: #fff2e5;
+        /*DANGER*/
+        --color-danger-900: #2d0e0e;
+        --color-danger-800: #5b1b1b;
+        --color-danger-700: #882929;
+        --color-danger-600: #b63636;
+        --color-danger-500: #e34444;
+        --color-danger-400: #e96969;
+        --color-danger-300: #ee8f8f;
+        --color-danger-200: #f4c8c8;
+        --color-danger-100: #fff0f0;
+        /*DISPLAYS*/
+        /* Display/01 (80px) */
+        --text-display-01: 80px;
+        --text-display-01--line-height: 80px;
+        --text-display-01--font-weight: 600;
+        --text-display-01--letter-spacing: -0.02em;
+
+        /* Display/02 (72px) */
+        --text-display-02: 72px;
+        --text-display-02--line-height: 74px;
+        --text-display-02--font-weight: 600;
+        --text-display-02--letter-spacing: -0.02em;
+
+        /* Display/03 (64px) */
+        --text-display-03: 64px;
+        --text-display-03--line-height: 68px;
+        --text-display-03--font-weight: 600;
+        --text-display-03--letter-spacing: -0.02em;
+        /*HEADINGS*/
+        /*HEADING 1*/
+        --text-heading-01: 48px;
+        --text-heading-01--line-height: 52px;
+        --text-heading-01--font-weight: 600;
+        --text-heading-01--letter-spacing: -2%;
+        /*HEADING 2*/
+        --text-heading-02: 40px;
+        --text-heading-02--line-height: 48px;
+        --text-heading-02--font-weight: 600;
+        --text-heading-02--letter-spacing: -1%;
+        /*HEADING 3*/
+        --text-heading-03: 32px;
+        --text-heading-03--line-height: 40px;
+        --text-heading-03--font-weight: 600;
+        --text-heading-03--letter-spacing: -1%;
+        /*HEADING 4*/
+        --text-heading-04: 24px;
+        --text-heading-04--line-height: 32px;
+        --text-heading-04--font-weight: 600;
+        --text-heading-04--letter-spacing: -1%;
+        /*BUTTON-TEXT STYLE*/
+        /*BUTTON-TEXT LARGE*/
+        --text-button-large: 18px;
+        --text-button-large--line-height: 56px;
+        --text-button-large--font-weight: 600;
+        --text-button-large--letter-spacing: -1%;
+        /*BUTTON-TEXT MEDIUM*/
+        --text-button-medium: 16px;
+        --text-button-medium--line-height: 48px;
+        --text-button-medium--font-weight: 600;
+        --text-button-medium--letter-spacing: -0.8%;
+        /*BUTTON-TEXT SMALL*/
+        --text-button-small: 14px;
+        --text-button-small--line-height: 40px;
+        --text-button-small--font-weight: 600;
+        --text-button-small--letter-spacing: -0.4%;
+        /*LABELS*/
+        /*LABEL XXL*/
+        --text-label-xxl: 18px;
+        --text-label-xxl--line-height: 100%;
+        --text-label-xxl--font-weight: 500;
+        --text-label-xxl--letter-spacing: 0px;
+        /*LABEL XL*/
+        --text-label-xl: 16px;
+        --text-label-xl--line-height: 100%;
+        --text-label-xl--font-weight: 500;
+        --text-label-xl--letter-spacing: 0px;
+        /*LABEL LARGE*/
+        --text-label-large: 14px;
+        --text-label-large--line-height: 100%;
+        --text-label-large--font-weight: 500;
+        --text-label-large--letter-spacing: 0px;
+        /*LABEL MEDIUM*/
+        --text-label-medium: 12px;
+        --text-label-medium--line-height: 12px;
+        --text-label-medium--font-weight: 500;
+        --text-label-medium--letter-spacing: 0px;
+        /*LABEL SMALL*/
+        --text-label-small: 10px;
+        --text-label-small--line-height: 12px;
+        --text-label-small--font-weight: 500;
+        --text-label-small--letter-spacing: 0px;
+        /*BODY TEXT */
+        /*BODY XXXL*/
+        --text-body-xxxl: 24px;
+        --text-body-xxxl--line-height: 32px;
+        --text-body-xxxl--font-weight: 400;
+        --text-body-xxxl--letter-spacing: 0%;
+        /*BODY XXL*/
+        /*BODY XXL 400*/
+        --text-body-xxl-400: 20px;
+        --text-body-xxl-400--line-height: 32px;
+        --text-body-xxl-400--font-weight: 400;
+        --text-body-xxl-400--letter-spacing: 0%;
+        /*BODY XXL 500*/
+        --text-body-xxl-500: 20px;
+        --text-body-xxl-500--line-height: 26px;
+        --text-body-xxl-500--font-weight: 500;
+        --text-body-xxl-500--letter-spacing: 0%;
+        /*body xxl 600*/
+        --text-body-xxl-600: 20px;
+        --text-body-xxl-600--line-height: 26px;
+        --text-body-xxl-600--font-weight: 600;
+        --text-body-xxl-600--letter-spacing: 0%;
+        /*BODY XL*/
+        /*BODY XL 400*/
+        --text-body-xl-400: 18px;
+        --text-body-xl-400--line-height: 24px;
+        --text-body-xl-400--font-weight: 400;
+        --text-body-xl-400--letter-spacing: 0%;
+        /*BODY XL 500*/
+        --text-body-xl-500: 18px;
+        --text-body-xl-500--line-height: 24px;
+        --text-body-xl-500--font-weight: 500;
+        --text-body-xl-500--letter-spacing: 0%;
+        /*BODY XL 600*/
+        --text-body-xl-600: 18px;
+        --text-body-xl-600--line-height: 24px;
+        --text-body-xl-600--font-weight: 600;
+        --text-body-xl-600--letter-spacing: 0%;
+        /*BODY LARGE*/
+        /*BODY LARGE 400*/
+        --text-body-large-400: 16px;
+        --text-body-large-400--line-height: 24px;
+        --text-body-large-400--font-weight: 400;
+        --text-body-large-400--letter-spacing: 0%;
+        /*BODY LARGE 500*/
+        --text-body-large-500: 16px;
+        --text-body-large-500--line-height: 22px;
+        --text-body-large-500--font-weight: 500;
+        --text-body-large-500--letter-spacing: 0%;
+        /*BODY LARGE 600*/
+        --text-body-large-600: 16px;
+        --text-body-large-600--line-height: 22px;
+        --text-body-large-600--font-weight: 600;
+        --text-body-large-600--letter-spacing: 0%;
+        /*BODY MEDIUM*/
+        /*BODY MEDIUM 400*/
+        --text-body-medium-400: 14px;
+        --text-body-medium-400--line-height: 22px;
+        --text-body-medium-400--font-weight: 400;
+        --text-body-medium-400--letter-spacing: -1%;
+        /*BODY MEDIUM 500*/
+        --text-body-medium-500: 14px;
+        --text-body-medium-500--line-height: 20px;
+        --text-body-medium-500--font-weight: 500;
+        --text-body-medium-500--letter-spacing: -1%;
+        /*BODY MEDIUM 600*/
+        --text-body-medium-600: 14px;
+        --text-body-medium-600--line-height: 20px;
+        --text-body-medium-600--font-weight: 600;
+        --text-body-medium-600--letter-spacing: -1%;
+        /*BODY SMALL*/
+        /*BODY SMALL 400*/
+        --text-body-small-400: 12px;
+        --text-body-small-400--line-height: 16px;
+        --text-body-small-400--font-weight: 400;
+        --text-body-small-400--letter-spacing: 0%;
+        /*BODY SMALL 500*/
+        --text-body-small-500: 12px;
+        --text-body-small-500--line-height: 16px;
+        --text-body-small-500--font-weight: 500;
+        --text-body-small-500--letter-spacing: 0%;
+        /*BODY SMALL 600*/
+        --text-body-small-600: 12px;
+        --text-body-small-600--line-height: 16px;
+        --text-body-small-600--font-weight: 600;
+        --text-body-small-600--letter-spacing: 0%;
+        /*BODY TINY*/
+        /*BODY TINY 400*/
+        --text-body-tiny-400: 10px;
+        --text-body-tiny-400--line-height: 10px;
+        --text-body-tiny-400--font-weight: 400;
+        --text-body-tiny-400--letter-spacing: 0%;
+        /*BODY TINY 500*/
+        --text-body-tiny-500: 10px;
+        --text-body-tiny-500--line-height: 10px;
+        --text-body-tiny-500--font-weight: 500;
+        --text-body-tiny-500--letter-spacing: 0%;
+        /*BODY TINY 600*/
+        --text-body-tiny-600: 10px;
+        --text-body-tiny-600--line-height: 10px;
+        --text-body-tiny-600--font-weight: 600;
+        --text-body-tiny-600--letter-spacing: 0%;
+        /*BUTTONS*/
+        /* BUTTONS PRIMARY*/
+        /*BUTTONS PRIMARY-PRIMARY*/
+        --color-btn-primary-primary: var(--color-primary-500);
+        --color-btn-primary-primary-hover: var(--color-primary-600);
+        --color-btn-primary-primary-disabled: var(--color-primary-200);
+        /*BUTTONS PRIMARY-SECONDARY*/
+        --color-btn-primary-secondary: var(--color-secondary-500);
+        --color-btn-primary-secondary-hover: var(--color-secondary-600);
+        --color-btn-primary-secondary-disabled: var(--color-secondary-200);
+        /*BUTTONS PRIMARY-GRAY*/
+        --color-btn-primary-gray: var(--color-gray-900);
+        --color-btn-primary-gray-hover: var(--color-gray-800);
+        --color-btn-primary-gray-disabled: var(--color-gray-200);
+        /*BUTTONS SECONDARY-PRIMARY*/
+        --color-btn-secondary-primary: var(--color-primary-100);
+        --color-btn-secondary-primary-hover: var(--color-primary-200);
+        --color-btn-secondary-primary-disabled: var(--color-primary-100);
+        /*BUTTONS SECONDARY-SECONDARY*/
+        --color-btn-secondary-secondary: var(--color-secondary-100);
+        --color-btn-secondary-secondary-hover: var(--color-secondary-200);
+        --color-btn-secondary-secondary-disabled: var(--color-secondary-100);
+        /*BUTTONS SECONDARY-GRAY*/
+        --color-btn-secondary-gray: var(--color-gray-50);
+        --color-btn-secondary-gray-hover: var(--color-gray-100);
+        --color-btn-secondary-gray-disabled: var(--color-gray-50);
+        /*BUTTONS TERTIARY-PRIMARY*/
+        --color-btn-tertiary-primary: var(--color-white);
+        --color-btn-tertiary-primary-hover: var(--color-primary-100);
+        --color-btn-tertiary-primary-disabled: var(--color-white);
+        /*BUTTONS TERTIARY-SECONDARY*/
+        --color-btn-tertiary-secondary: var(--color-white);
+        --color-btn-tertiary-secondary-hover: var(--color-secondary-100);
+        --color-btn-tertiary-secondary-disabled: var(--color-white);
+        /*BUTTONS TERTIARY-GRAY*/
+        --color-btn-tertiary-gray: var(--color-gray-50);
+        --color-btn-tertiary-gray-hover: var(--color-gray-100);
+        --color-btn-tertiary-gray-disabled: var(--color-gray-50);
+      }
+      @layer base {
+        body {
+          font-family: var(--font-sans);
+          @apply text-gray-900 antialiased;
+        }
+      }
+      @layer components {
+        .btn-primary {
+          background-color: var(--color-btn-primary-primary);
+          color: var(--color-white);
+        }
+        .btn-primary:hover {
+          background-color: var(--color-btn-primary-primary-hover);
+        }
+        .btn-primary:disabled {
+          background-color: var(--color-btn-primary-primary-disabled);
+          cursor: not-allowed;
+        }
+        .btn-secondary {
+          background-color: var(--color-btn-secondary-primary);
+          color: var(--color-gray-900);
+        }
+        .btn-secondary:hover {
+          background-color: var(--color-btn-secondary-primary-hover);
+        }
+        .btn-secondary:disabled {
+          background-color: var(--color-btn-secondary-primary-disabled);
+          cursor: not-allowed;
+        }
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="w-full font-sans">
+
+    <div class="bg-gray-900 text-gray-300 h-12">
+        <div class="mx-auto flex justify-between items-center text-gray-500 px-[32px]  h-full">
+          <nav class="flex gap-6  text-body-md h-full items-stretch">
+            <a href="./index.html"
+                class="hover:shadow-[inset_0px_4px_0px_0px_#FF6636] transition duration-500 text-gray-500 hover:text-white flex items-center text-[14px]">Home</a>
+            <a
+              href="#"
+              class=" hover:shadow-[inset_0px_4px_0px_0px_#FF6636] text-gray-500 hover:text-white transition duration-500 h-full flex items-center text-[14px]"
+              >Courses</a
+            >
+            <a
+              href="#"
+              class="hover:shadow-[inset_0px_4px_0px_0px_#FF6636] text-gray-500 hover:text-white transition duration-500 h-full flex items-center text-[14px]"
+              >About</a
+            >
+            <a
+              href="#"
+              class="hover:shadow-[inset_0px_4px_0px_0px_#FF6636] text-gray-500 hover:text-white transition duration-500 h-full flex items-center text-[14px]"
+              >Contact</a
+            >
+            <a
+              href="#"
+              class="hover:shadow-[inset_0px_4px_0px_0px_#FF6636] text-gray-500 hover:text-white transition duration-500 h-full flex items-center text-[14px]"
+              >Become an Instructor</a
+            >
+          </nav>
+          <div class="flex gap-4 text-body-md items-center">
+            <select
+              class="bg-transparent cursor-pointer hover:text-white transition duration-500 outline-none text-[14px]"
+            >
+              <option>USD</option>
+            </select>
+            <select
+              class="bg-transparent cursor-pointer hover:text-white transition duration-500 outline-none text-[14px]"
+            >
+              <option>English</option>
+            </select>
+          </div>
+        </div>
+    </div>
+
+    <div class="bg-white border-b border-gray-100 py-6 px-8">
+        <div class="mx-auto flex justify-between items-center px-[36px] gap-8">
+          <div class="flex items-center gap-8">
+            <div
+              class="flex items-center gap-2 cursor-pointer"
+              href="test-page1.html"
+            >
+              <img
+                src="assets/imgs/GraduationCap.svg"
+                alt="E-tutor"
+                class="h-8"
+              />
+              <span class="text-heading-03 text-gray-900">E-tutor</span>
+            </div>
+
+            <div class="flex items-center gap-[16px]">
+              <div class="relative">
+                <select
+                  class="w-[200px] h-[48px] border border-gray-100 px-4 py-2 rounded text-body-lg outline-none cursor-pointer"
+                >
+                  <option>Browse</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex-1 max-w-2xl relative">
+              <span
+                class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                  />
+                </svg>
+              </span>
+              <input
+                type="text"
+                placeholder="What do you want learn..."
+                class="w-[424px] h-[48px] border border-gray-100 py-2 pl-12 pr-4 rounded text-body-lg focus:border-primary-500 outline-none"
+              />
+            </div>
+          </div>
+
+          <div class="flex items-center gap-6">
+            <div class="flex gap-4">
+              <button class="group p-2 cursor-pointer">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="text-gray-900 group-hover:text-primary-500 transition-colors"
+                >
+                  <path
+                    d="M5.26904 9.75C5.2678 8.86051 5.44262 7.97957 5.78343 7.15796C6.12424 6.33635 6.6243 5.59031 7.25477 4.96286C7.88525 4.33541 8.63368 3.83895 9.45693 3.5021C10.2802 3.16525 11.1619 2.99467 12.0514 3.00019C15.763 3.02778 18.7317 6.11282 18.7317 9.83474V10.5C18.7317 13.8577 19.4342 15.8062 20.0529 16.8711C20.1196 16.9849 20.1551 17.1142 20.1558 17.2461C20.1565 17.378 20.1224 17.5077 20.0569 17.6222C19.9915 17.7367 19.8971 17.8319 19.7831 17.8982C19.6691 17.9646 19.5397 17.9997 19.4078 18H4.59222C4.46034 17.9997 4.33087 17.9645 4.21689 17.8982C4.1029 17.8318 4.00844 17.7366 3.94301 17.6221C3.87759 17.5076 3.84352 17.3778 3.84425 17.2459C3.84498 17.1141 3.88048 16.9847 3.94716 16.8709C4.56622 15.806 5.26904 13.8575 5.26904 10.5L5.26904 9.75Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <path
+                    d="M9 18V18.75C9 19.5456 9.31607 20.3087 9.87868 20.8713C10.4413 21.4339 11.2044 21.75 12 21.75C12.7956 21.75 13.5587 21.4339 14.1213 20.8713C14.6839 20.3087 15 19.5456 15 18.75V18"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="group p-2 cursor-pointer">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="text-gray-900 group-hover:text-primary-500 transition-colors"
+                >
+                  <path
+                    d="M12 20.25C12 20.25 2.625 15 2.625 8.625C2.62519 7.49825 3.01561 6.40634 3.72989 5.53492C4.44416 4.6635 5.4382 4.06635 6.54299 3.84501C7.64778 3.62366 8.79514 3.79178 9.78999 4.32078C10.7848 4.84978 11.5658 5.70701 12 6.74672L12 6.74673C12.4342 5.70701 13.2152 4.84979 14.21 4.32078C15.2049 3.79178 16.3522 3.62366 17.457 3.84501C18.5618 4.06635 19.5558 4.6635 20.2701 5.53492C20.9844 6.40634 21.3748 7.49825 21.375 8.625C21.375 15 12 20.25 12 20.25Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="group p-2 cursor-pointer">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="text-gray-900 group-hover:text-primary-500 transition-colors"
+                >
+                  <path
+                    d="M7.5 19.5C7.91421 19.5 8.25 19.8358 8.25 20.25C8.25 20.6642 7.91421 21 7.5 21C7.08579 21 6.75 20.6642 6.75 20.25C6.75 19.8358 7.08579 19.5 7.5 19.5Z"
+                    fill="#1D2026"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M17.25 21.75C18.0784 21.75 18.75 21.0784 18.75 20.25C18.75 19.4216 18.0784 18.75 17.25 18.75C16.4216 18.75 15.75 19.4216 15.75 20.25C15.75 21.0784 16.4216 21.75 17.25 21.75Z"
+                    fill="#1D2026"
+                  />
+                  <path
+                    d="M3.96429 6.75H20.7857L18.3108 15.4121C18.2213 15.7255 18.0321 16.0012 17.7718 16.1975C17.5116 16.3938 17.1945 16.5 16.8685 16.5H7.88145C7.55549 16.5 7.23839 16.3938 6.97816 16.1975C6.71792 16.0012 6.52872 15.7255 6.43917 15.4121L3.04827 3.54396C3.0035 3.38725 2.90889 3.24939 2.77878 3.15124C2.64866 3.05309 2.49011 3 2.32713 3H0.75"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="flex gap-3">
+              <button
+                class="btn-secondary px-6 py-2.5 bg-primary-100 text-primary-500 hover:bg-primary-200 transition-colors cursor-pointer"
+              >
+                Create Account
+              </button>
+              <button
+                class="btn-primary px-8 py-2.5 bg-primary-500 text-white hover:bg-primary-600 transition-colors cursor-pointer"
+              >
+                Sign In
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="py-20 bg-white relative">
+      <div class="max-w-[1320px] mx-auto px-4">
+        <h2 class="text-heading-02 text-center text-gray-900 mb-12">
+          Recently added courses
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"id="hoverArea">
+            <div class="relative aspect-video overflow-hidden">
+              <img
+                src="assets/imgs/recentlypic1.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                alt=""
+              />
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-3">
+                <span
+                  class="text-label-small px-2 py-1 bg-primary-100 text-primary-600 uppercase"
+                  >Design</span
+                >
+                <span class="text-body-xl-500 text-primary-500">$57</span>
+              </div>
+              <h3
+                class="text-body-large-500 text-gray-900 mb-4 line-clamp-2 h-10"
+              >
+                The Python Mega Course: Build 10 Real World Applications
+              </h3>
+              <div
+                class="border-t border-gray-100 pt-4 flex justify-between items-center"
+              >
+                <div class="flex items-center gap-1">
+                  <span class="text-orange-400">★</span>
+                  <span class="text-sm font-semibold">5.0</span>
+                </div>
+                <div class="text-xs text-gray-500 flex gap-1 items-center">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10 12.5C12.7614 12.5 15 10.2614 15 7.5C15 4.73858 12.7614 2.5 10 2.5C7.23858 2.5 5 4.73858 5 7.5C5 10.2614 7.23858 12.5 10 12.5Z"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-miterlimit="10"
+                    />
+                    <path
+                      d="M2.42102 16.8743C3.18943 15.5442 4.29431 14.4398 5.62468 13.672C6.95505 12.9042 8.46405 12.5 10.0001 12.5C11.5361 12.5 13.0451 12.9043 14.3755 13.6721C15.7058 14.44 16.8107 15.5444 17.5791 16.8744"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span class="text-gray-900 font-medium"> 265.7K</span>
+                  students
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+          >
+            <div class="relative aspect-video overflow-hidden">
+              <img
+                src="assets/imgs/recentlypic2.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                alt=""
+              />
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-3">
+                <span
+                  class="text-label-small px-2 py-1 bg-danger-100 text-danger-600 uppercase"
+                  >IT & Software</span
+                >
+                <span class="text-body-xl-500 text-primary-500">$57</span>
+              </div>
+              <h3
+                class="text-body-large-500 text-gray-900 mb-4 line-clamp-2 h-10"
+              >
+                Facebook Ads & Facebook Marketing MASTERY 2021 Cours...
+              </h3>
+              <div
+                class="border-t border-gray-100 pt-4 flex justify-between items-center"
+              >
+                <div class="flex items-center gap-1">
+                  <span class="text-orange-400">★</span>
+                  <span class="text-sm font-semibold">5.0</span>
+                </div>
+                <div class="text-xs text-gray-500 flex gap-1 items-center">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10 12.5C12.7614 12.5 15 10.2614 15 7.5C15 4.73858 12.7614 2.5 10 2.5C7.23858 2.5 5 4.73858 5 7.5C5 10.2614 7.23858 12.5 10 12.5Z"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-miterlimit="10"
+                    />
+                    <path
+                      d="M2.42102 16.8743C3.18943 15.5442 4.29431 14.4398 5.62468 13.672C6.95505 12.9042 8.46405 12.5 10.0001 12.5C11.5361 12.5 13.0451 12.9043 14.3755 13.6721C15.7058 14.44 16.8107 15.5444 17.5791 16.8744"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span class="text-gray-900 font-medium"> 265.7K</span>
+                  students
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+          >
+            <div class="relative aspect-video overflow-hidden">
+              <img
+                src="assets/imgs/recentlypic3.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                alt=""
+              />
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-3">
+                <span
+                  class="text-label-small px-2 py-1 bg-secondary-100 text-secondary-600 uppercase"
+                  >Developments</span
+                >
+                <span class="text-body-xl-500 text-primary-500">$57</span>
+              </div>
+              <h3
+                class="text-body-large-500 text-gray-900 mb-4 line-clamp-2 h-10"
+              >
+                2021 Complete Python Bootcamp From Zero to Hero in Python
+              </h3>
+              <div
+                class="border-t border-gray-100 pt-4 flex justify-between items-center"
+              >
+                <div class="flex items-center gap-1">
+                  <span class="text-orange-400">★</span>
+                  <span class="text-sm font-semibold">5.0</span>
+                </div>
+                <div class="text-xs text-gray-500 flex gap-1 items-center">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10 12.5C12.7614 12.5 15 10.2614 15 7.5C15 4.73858 12.7614 2.5 10 2.5C7.23858 2.5 5 4.73858 5 7.5C5 10.2614 7.23858 12.5 10 12.5Z"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-miterlimit="10"
+                    />
+                    <path
+                      d="M2.42102 16.8743C3.18943 15.5442 4.29431 14.4398 5.62468 13.672C6.95505 12.9042 8.46405 12.5 10.0001 12.5C11.5361 12.5 13.0451 12.9043 14.3755 13.6721C15.7058 14.44 16.8107 15.5444 17.5791 16.8744"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span class="text-gray-900 font-medium"> 265.7K</span>
+                  students
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+          >
+            <div class="relative aspect-video overflow-hidden">
+              <img
+                src="assets/imgs/recentlypic4.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                alt=""
+              />
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-3">
+                <span
+                  class="text-label-small px-2 py-1 bg-secondary-100 text-secondary-600 uppercase"
+                  >Design</span
+                >
+                <span class="text-body-xl-500 text-primary-500">$57</span>
+              </div>
+              <h3
+                class="text-body-large-500 text-gray-900 mb-4 line-clamp-2 h-10"
+              >
+                How to get Diamond in soloQ | League of Legends | Season 11
+              </h3>
+              <div
+                class="border-t border-gray-100 pt-4 flex justify-between items-center"
+              >
+                <div class="flex items-center gap-1">
+                  <span class="text-orange-400">★</span>
+                  <span class="text-sm font-semibold">5.0</span>
+                </div>
+                <div class="text-xs text-gray-500 flex gap-1 items-center">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10 12.5C12.7614 12.5 15 10.2614 15 7.5C15 4.73858 12.7614 2.5 10 2.5C7.23858 2.5 5 4.73858 5 7.5C5 10.2614 7.23858 12.5 10 12.5Z"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-miterlimit="10"
+                    />
+                    <path
+                      d="M2.42102 16.8743C3.18943 15.5442 4.29431 14.4398 5.62468 13.672C6.95505 12.9042 8.46405 12.5 10.0001 12.5C11.5361 12.5 13.0451 12.9043 14.3755 13.6721C15.7058 14.44 16.8107 15.5444 17.5791 16.8744"
+                      stroke="#564FFD"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span class="text-gray-900 font-medium"> 265.7K</span>
+                  students
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <button
+            class="bg-orange-50 text-[#FF6636] px-6 py-3 font-semibold inline-flex items-center gap-2 hover:bg-[#FF6636] hover:text-white transition-colors cursor-pointer"
+          >
+            Browse All Course
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-[433px] border border-[#E9EAF0] bg-white shadow-[0px_4px_20px_0px_#1D20261F] absolute left-[400px] top-0 hidden" id="card">
+        <div class="max-w-[424px] gap-5 p-5">
+          <div>
+            <div class="text-label-small px-[6px] py-[4px] inline-block gap-[10px] text-secondary-700 uppercase bg-secondary-100">Developments</div>
+            <p class="text-body-xl-500 text-gray-900 mt-[10px] max-w-[384px]">2021 Complete Python Bootcamp From Zero to Hero in Python</p>
+          </div>
+          <div class="flex items-center justify-between">
+            <div class="flex gap-3 mt-[18px] ">
+                <img src="assets/imgs/Photo.svg" alt="photo">
+                <div>
+                    <p class="text-body-medium-400 text-gray-500">Course by</p>
+                    <p class="text-body-medium-400 text-gray-900">Kevin Gilbert</p>
+                </div>
+            </div>
+            <div class="flex gap-[6px]">
+                <img src="assets/imgs/Star.svg" alt="star">
+                <div class="flex gap-[2px]">
+                    <div class="text-body-large-500 text-gray-900">5.0</div>
+                    <div class="text-body-medium-400 text-gray-600">(357,914)</div>
+                </div>
+            </div>
+            
+          </div>
+          <div class="flex items-center gap-[49px] mt-[20px]">
+            <div class="flex gap-[6px]">
+                <img src="assets/imgs/User.svg" alt="user">
+                <div class="text-body-medium-600 text-gray-700">265.7K <span class="text-body-medium-400">students</span></div>
+            </div>
+            <div class="flex gap-[6px]">
+                <img src="assets/imgs/bar-chart.svg" alt="beginner">
+                <div class="text-body-medium-400 text-gray-700">Beginner</div>
+            </div>
+            <div class="flex gap-[6px]">
+                <img src="assets/imgs/Clock.svg" alt="time">
+                <div class="text-body-medium-400 text-gray-700">6 hour</div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between mt-[20px] border-b border-[#E9EAF0] -mx-5 px-5 pb-5" >
+            <div class="flex items-center gap-[10px]">
+              <div class="flex gap-[4px] items-center">
+                <p class="text-body-xxxl text-gray-900">$14.00</p>
+                <p class="text-gray-500 line-through">$26.00</p>
+              </div>
+              <div class="text-label-large text-primary-500 bg-primary-100 inline-block py-2 px-3 uppercase">
+                56% off
+              </div>
+            </div>
+              <div class="bg-primary-100 p-[12px]">
+                <img src="assets/imgs/Heart (1).svg" alt="heart">
+              </div>
+            
+          </div>
+
+          <div class="mt-[20px] border-b border-[#E9EAF0] mb-5 -mx-5 px-5 ">
+            <h3 class="text-label-medium uppercase text-gray-900 mb-[8px]">What you’ll learn</h3>
+            <ul class="">
+                <li class="flex items-start gap-2 text-body-medium-400 text-gray-600 mb-2">
+                    <img src="assets/imgs/Check.svg" alt="check">Learn to use Python professionally, learning both Python 2 and Python 3!</li>
+                <li class="flex items-start gap-2 text-body-medium-400 text-gray-600 mb-2">
+                    <img src="assets/imgs/Check.svg" alt="check">Create games with Python, like Tic Tac Toe and Blackjack!</li>
+                <li class="flex items-start gap-2 text-body-medium-400 text-gray-600 mb-5">
+                    <img src="assets/imgs/Check.svg" alt="check">Create games with Python, like Tic Tac Toe and Blackjack!</li>
+            </ul>
+          </div>
+
+
+          <div class="mb-[22px]">
+          <button class="flex items-center px-[125px] gap-[12px] btn-primary px-[24px] block w-full text-button-medium mb-3"><img src="assets/imgs/ShoppingCartSimple (2).svg" alt="ShoppingCartSimple">Add to Cart</button>
+          <button class="text-button-medium btn-secondary-primary bg-primary-100 block w-full text-primary-500">Course Detail</button>
+          </div>
+        </div>
+        
+      </div>
+
+    </section>
+
+    <script>
+
+      const hoverArea = document.getElementById("hoverArea");
+      const card = document.getElementById("card");
+
+      function showcard () {
+        card.classList.remove("hidden");
+      }
+      function hidecard () {
+        card.classList.add("hidden");
+      }
+
+      hoverArea.addEventListener("mouseenter", showcard);
+      hoverArea.addEventListener("mouseleave", hidecard);
+      card.addEventListener("mouseenter", showcard);
+      card.addEventListener("mouseleave", hidecard);
+    </script>
+
+  </body>
+</html>
