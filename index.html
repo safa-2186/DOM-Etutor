@@ -524,7 +524,7 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div
-            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"id="hoverArea">
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300 hoverArea">
             <div class="relative aspect-video overflow-hidden">
               <img
                 src="assets/imgs/recentlypic1.png"
@@ -581,7 +581,7 @@
             </div>
           </div>
           <div
-            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300 hoverArea"
           >
             <div class="relative aspect-video overflow-hidden">
               <img
@@ -639,7 +639,7 @@
             </div>
           </div>
           <div
-            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300 hoverArea"
           >
             <div class="relative aspect-video overflow-hidden">
               <img
@@ -697,7 +697,7 @@
             </div>
           </div>
           <div
-            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300"
+            class="bg-white border border-gray-100 group hover:shadow-xl transition-all duration-300 hoverArea"
           >
             <div class="relative aspect-video overflow-hidden">
               <img
@@ -845,7 +845,7 @@
 
     <script>
 
-      const hoverArea = document.getElementById("hoverArea");
+      const hoverAreas = document.querySelectorAll(".hoverArea");
       const card = document.getElementById("card");
 
       function showcard () {
@@ -855,11 +855,14 @@
         card.classList.add("hidden");
       }
 
-      hoverArea.addEventListener("mouseenter", showcard);
-      hoverArea.addEventListener("mouseleave", hidecard);
+      hoverAreas.forEach(area => {
+         area.addEventListener("mouseenter", showcard);
+         area.addEventListener("mouseleave", hidecard);
+      });
+      
       card.addEventListener("mouseenter", showcard);
       card.addEventListener("mouseleave", hidecard);
-      
+
     </script>
 
   </body>
